@@ -1,0 +1,11 @@
+﻿Prompt,Temperature,Rank,Token ID,Candidate Token,Raw Logit,Scaled Logit,Probability (%)
+what is the capital of india,1.0,1,1701,"'?""'",-69.695,-69.695,27.49
+what is the capital of india,1.0,2,30,'?',-70.1629,-70.1629,17.22
+what is the capital of india,1.0,3,10091,'?)',-71.2729,-71.2729,5.67
+what is the capital of india,1.0,4,11,"','",-71.3797,-71.3797,5.1
+what is the capital of india,1.0,5,290,' and',-71.4492,-71.4492,4.76
+The capital of India is new,1.0,1,12517,' Delhi',-77.9186,-77.9186,15.57
+The capital of India is new,1.0,2,284,' to',-78.284,-78.284,10.8
+The capital of India is new,1.0,3,11,"','",-78.4708,-78.4708,8.96
+The capital of India is new,1.0,4,290,' and',-78.7961,-78.7961,6.47
+The capital of India is new,1.0,5,13,'.',-78.9112,-78.9112,5.77
